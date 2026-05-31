@@ -1,0 +1,47 @@
+INFO:     Will watch for changes in these directories: ['/Users/azzu/Documents/Learning/Projects/AI-Cloud-Cost-Detective/backend']
+ERROR:    [Errno 48] Address already in use
+INFO:     Will watch for changes in these directories: ['/Users/azzu/Documents/Learning/Projects/AI-Cloud-Cost-Detective/backend']
+ERROR:    [Errno 48] Address already in use
+INFO:     Will watch for changes in these directories: ['/Users/azzu/Documents/Learning/Projects/AI-Cloud-Cost-Detective/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [34564] using WatchFiles
+INFO:     Started server process [34570]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51202 - "GET /docs HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34570]
+INFO:     Stopping reloader process [34564]
+INFO:     Will watch for changes in these directories: ['/Users/azzu/Documents/Learning/Projects/AI-Cloud-Cost-Detective/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [34921] using WatchFiles
+INFO:     Started server process [34927]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51228 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51228 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51228 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51228 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51228 - "GET / HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34927]
+INFO:     Stopping reloader process [34921]
+INFO:     Will watch for changes in these directories: ['/Users/azzu/Documents/Learning/Projects/AI-Cloud-Cost-Detective/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [35121] using WatchFiles
+INFO:     Started server process [35126]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:51247 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51274 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51309 - "GET /api/resource-groups HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51313 - "GET /api/resource-groups HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [35126]
+INFO:     Stopping reloader process [35121]
